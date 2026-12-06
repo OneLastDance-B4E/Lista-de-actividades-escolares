@@ -93,6 +93,7 @@ h1{font-size:clamp(20px,3vw,29px);font-weight:500;letter-spacing:2px;margin:0}
 .steps li {
     display: flex;
     align-items: flex-start;
+    flex-wrap: nowrap;
     gap: 12px;
     padding: 12px 10px;
     margin: 5px 0;
@@ -106,10 +107,16 @@ h1{font-size:clamp(20px,3vw,29px);font-weight:500;letter-spacing:2px;margin:0}
     line-height: 1.4;
 }
 
-.steps input {
+.steps li > input[type="checkbox"] {
+    display: inline-block;
+    width: 16px !important;
+    height: 16px;
+    flex: 0 0 16px;
+    align-self: flex-start;
     accent-color: #91b49a;
-    margin-top: 4px;
-    flex-shrink: 0;
+    margin: 4px 0 0;
+    padding: 0;
+
 }
 
 .steps li .icon-btn {
